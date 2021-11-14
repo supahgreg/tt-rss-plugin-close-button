@@ -1,7 +1,7 @@
 <?php
 class Close_Button extends Plugin {
 	function init($host) {
-		$this->host->add_hook($this->host::HOOK_ARTICLE_BUTTON, $this);
+		$host->add_hook($host::HOOK_ARTICLE_BUTTON, $this);
 	}
 
 	function about() {
