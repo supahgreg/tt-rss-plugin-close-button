@@ -18,7 +18,7 @@ class Close_Button extends Plugin {
 		if (!get_pref(Prefs::COMBINED_DISPLAY_MODE)) {
 			return "<i class='material-icons icon-close-article'
 				style='cursor : pointer' onclick='Article.close()'
-				title='".__('Close article')."'>close</i>";
+				title=\"".__('Close article')."\">close</i>";
 		}
 		return "";
 	}
